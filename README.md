@@ -1,5 +1,7 @@
 # Notlar API
 
+Emirhan Sezgin
+
 Express.js ile yazılmış, JSON dosyasında veri tutan basit bir not API'si.
 
 ## Kurulum
